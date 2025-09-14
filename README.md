@@ -1,4 +1,4 @@
-# Yàkóyò - Restaurant Finder App
+# Yàkóyò - Amala Spot Finder App
 
 A modern, AI-powered restaurant discovery platform designed specifically for food lovers, with a special focus on African cuisine and local dining experiences.
 
@@ -175,8 +175,8 @@ restaurantFinder/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/restaurantFinder.git
-   cd restaurantFinder
+   git clone [https://github.com/MakindeAhmed2110/Yakoyo.git]
+   cd Yakoyo
    ```
 
 2. **Install dependencies**
